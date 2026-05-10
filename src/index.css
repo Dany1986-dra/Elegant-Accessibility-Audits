@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-dark-bg: #050505;
+  --color-dark-panel: #0a0a0a;
+  --color-dark-card: #111111;
+  --color-dark-sidebar: #080808;
+  --color-dark-input: #151515;
+  --color-dark-border: rgba(255, 255, 255, 0.1);
+  --color-dark-border-light: rgba(255, 255, 255, 0.05);
+  --color-dark-text: #e0e0e0;
+}
+

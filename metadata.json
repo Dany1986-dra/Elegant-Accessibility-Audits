@@ -1,0 +1,6 @@
+{
+  "name": "A11yInsight - Gemma Accessibility Checker",
+  "description": "An AI-powered accessibility checker that analyzes websites for WCAG compliance, including contrast, font sizes, and missing alt tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
